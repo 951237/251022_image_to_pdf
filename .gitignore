@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Project specific
+result/*.pdf
+imgs/*.jpg
+imgs/*.jpeg
+imgs/*.png
+imgs/*.gif
+imgs/*.bmp
+imgs/*.tiff
+imgs/*.tif
+
+# OS
+.DS_Store
+Thumbs.db
